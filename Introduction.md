@@ -32,6 +32,7 @@ The following tasks are done automatically:
   * [Projects using Pebble Autoconf](Projects)
   * [Acknowledgements](Acknowledgements)
   * [The team](Team)
+
 ## Get started
 Have a look at [Installation](Installation) and [Configuration](Configuration) to start using Pebble Autoconfig.
 

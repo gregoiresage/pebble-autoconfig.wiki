@@ -1,4 +1,4 @@
-Please tell us if you are using Pebble Autoconfig in your project and we will link to you. You can contact us through the [Team](Team.md) page.
+Please tell us if you are using Pebble Autoconfig in your project and we will link to you. You can contact us through the [Team](Team) page.
 
 ## Apps
 Drink Counter available on the [pebble appstore](http://pblweb.com/appstore/52f4c68914d68cbb680002ee/)

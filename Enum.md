@@ -1,4 +1,3 @@
-# Enum
 An enum can be one of a defined number of choices. It will be generated as a choice list in HTML.
 
 ## Overview

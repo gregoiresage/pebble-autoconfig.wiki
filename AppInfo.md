@@ -1,10 +1,3 @@
-# App Info
-
-
-
----
-
-
 The following sections must be configured in _appinfo.json_ to enable Pebble Autoconfig:
 
   1. capabilities

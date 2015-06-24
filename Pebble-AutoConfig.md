@@ -1,5 +1,3 @@
-# Introduction
-
 ## Who should read this
 Anyone writing applications for the [Pebble Watch](http://getpebble.com).
 

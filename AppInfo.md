@@ -142,10 +142,10 @@ Each preference has a type which translates to a variable type in C.
 
 Type can be one of these:
 
-  * [boolean](Boolean.md) (bool)
-  * [enum](Enum.md)
-  * [integer](Integer.md) (int32\_t)
-  * [string](String.md) (char[.md](.md))
+  * [boolean](Boolean) (bool)
+  * [enum](Enum)
+  * [integer](Integer) (int32\_t)
+  * [string](String) (char[])
 
 ```
 "type": "integer",

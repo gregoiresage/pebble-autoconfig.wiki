@@ -1,4 +1,3 @@
-# String
 A string is an array of characters. Is represented by a text field validated by regex in the HTML.
 
 ## Overview

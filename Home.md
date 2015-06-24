@@ -23,7 +23,7 @@ The following tasks are done automatically:
   1. Provides accessors to get the value of your settings in your code
 
 ## Get started
-Have a look at [Installation](Installation.md) and [Configuration](Configuration.md) to start using Pebble Autoconfig.
+Have a look at [Installation](Installation) and [Configuration](Configuration) to start using Pebble Autoconfig.
 
 ## Tested on
 <table border='0'>

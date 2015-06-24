@@ -1,4 +1,3 @@
-# Integer
 Integer is a whole number value. We support values according to [int32\_t](http://pubs.opengroup.org/onlinepubs/9699919799/basedefs/stdint.h.html#tag_13_47_03_02). Integer values will be represented by a text field and a slider in the HTML.
 
 ## Overview

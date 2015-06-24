@@ -1,11 +1,11 @@
 # Configuration
 Two files need to be configured to use Pebble Autoconfig:
 
-  1. [App Info (appinfo.json)](AppInfo.md)
-  1. [Main (main.c)](Main.md)
+  1. [App Info (appinfo.json)](AppInfo)
+  1. [Main (main.c)](Main)
 
 ## App Info
-For full explaination of available fields and configuration, see the [App Info](AppInfo.md) page.
+For full explaination of available fields and configuration, see the [App Info](AppInfo) page.
 
 ### Example
 ```

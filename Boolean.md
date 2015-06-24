@@ -1,4 +1,3 @@
-# Boolean
 A boolean is either true or false. Is is represented by a flip switch in the generated HTML file and by two radio buttons in the embedded version. The text for the on and the off value can be customized by setting on-text and off-text to new values.
 
 ## Overview

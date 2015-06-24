@@ -10,8 +10,8 @@ pip install -r requirements.txt
   1. Extract Pebble Autoconfig to a temporary folder
   1. Remove the wsript and pebble-js-app.js file from your project
   1. Copy the wtools folder and wscript file from the temporary directory to your project directory
-  1. Modify your [appinfo.json](Configuration#App_Info.md)
-  1. Modify your [main.c](Configuration#Main.md)
+  1. Modify your [appinfo.json](Configuration#App_Info)
+  1. Modify your [main.c](Configuration#Main)
   1. Build your project
   1. If not using embedded mode, host autoconfig.html online
   1. From Pebble on your phone, select your app and click Settings
@@ -34,8 +34,8 @@ ln -s pebble-autoconfig/wscript-submodule wscript
   or
 cp pebble-autoconfig/wscript-submodule wscript
 ```
-  1. Modify your [appinfo.json](Configuration#App_Info.md)
-  1. Modify your [main.c](Configuration#Main.md)
+  1. Modify your [appinfo.json](Configuration#App_Info)
+  1. Modify your [main.c](Configuration#Main)
   1. Build your project
   1. If not using embedded mode, host autoconfig.html online
   1. From Pebble on your phone, select your app and click Settings

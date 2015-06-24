@@ -19,21 +19,21 @@ The following tasks are done automatically:
   1. Send the values to the Pebble Watch
   1. Stores the values in the local storage of the watch
   1. Provides accessors to get the value of your settings in your code
-  * [Introduction](Introduction.md)
-  * [What's new?](WhatsNew.md)
-  * [Installation](Installation.md)
-  * [Configuration](Configuration.md)
-    * [App Info](AppInfo.md)
-      * [Boolean](Boolean.md)
-      * [Enum](Enum.md)
-      * [Integer](Integer.md)
-      * [String](String.md)
-    * [Main](Main.md)
-  * [Projects using Pebble Autoconf](Projects.md)
-  * [Acknowledgements](Acknowledgements.md)
-  * [The team](Team.md)
+  * [Introduction](Introduction)
+  * [What's new?](WhatsNew)
+  * [Installation](Installation)
+  * [Configuration](Configuration)
+    * [App Info](AppInfo)
+      * [Boolean](Boolean)
+      * [Enum](Enum)
+      * [Integer](Integer)
+      * [String](String)
+    * [Main](Main)
+  * [Projects using Pebble Autoconf](Projects)
+  * [Acknowledgements](Acknowledgements)
+  * [The team](Team)
 ## Get started
-Have a look at [Installation](Installation.md) and [Configuration](Configuration.md) to start using Pebble Autoconfig.
+Have a look at [Installation](Installation) and [Configuration](Configuration) to start using Pebble Autoconfig.
 
 ## Tested on
 <table border='0'>

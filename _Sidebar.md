@@ -1,4 +1,4 @@
-  * [Introduction](Introduction)
+  * [Introduction](Home)
   * [What's new?](WhatsNew)
   * [Installation](Installation)
   * [Configuration](Configuration)

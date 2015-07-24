@@ -57,8 +57,9 @@ The preference section is Pebble Autoconfig specific. All settings here will be 
 ```
 
 **Overview**
+
 | **Property** | **Required** | **Type** | **Description** |
-|:-------------|:-------------|:---------|:----------------|
+|-------------|-------------|---------|----------------|
 | **embedded** | no           | boolean  | Use embedded or hosted solution |
 | **debug**    | no           | boolean  | Enable debug logging in embedded mode |
 | **url**      | yes          | string   | The url of the hosted configuration page |

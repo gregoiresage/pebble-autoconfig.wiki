@@ -116,6 +116,7 @@ Type can be one of these:
   * [enum](Enum)
   * [integer](Integer) (int32\_t)
   * [string](String) (char[])
+  * [color](Color) (GColor)
 
 ```
 "type": "integer",

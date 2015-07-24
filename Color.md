@@ -14,7 +14,7 @@
 	"name": "mycolor",
 	"title": "Color",
 	"description": "The background color",
-	"type": "integer",
+	"type": "color",
 	"default": "0x00FF00"
 },
 ```

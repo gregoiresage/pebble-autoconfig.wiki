@@ -41,9 +41,6 @@ The preference section is Pebble Autoconfig specific. All settings here will be 
 **Example**
 ```
 "preferences": {
-	"embedded": false,
-	"debug": true,
-	"url": "http://wiki.pebble-autoconfig.googlecode.com/git/example/autoconfig.html",
 	"description": "Use the form to configure your <strong>Pebble Watch</strong>",
 	"items": [{
 		"name": "length",
@@ -60,37 +57,9 @@ The preference section is Pebble Autoconfig specific. All settings here will be 
 
 | **Property** | **Required** | **Type** | **Description** |
 |-------------|-------------|---------|----------------|
-| **embedded** | no           | boolean  | Use embedded or hosted solution |
-| **debug**    | no           | boolean  | Enable debug logging in embedded mode |
-| **url**      | yes          | string   | The url of the hosted configuration page |
 | **description** | no           | string   | A description added to configuration page |
 | **items**    | no           | array of object | An array of configuration items |
 
-
-### embedded
-If set to true a configuration page will be embedded in the JavaScript. It is using a hack that might not be supported in the future. If set to false JavaScript will not change when new settings are added so that is the prefered method to not be affected by the iOS JavaScript freeze.
-
-URL property will be ignored if this is enabled.
-
-```
-"embedded": false,
-```
-
-### debug
-Print some debug information, including user-agent, to JavaScript console and a div in the embedded configuration page.
-
-```
-"debug": true,
-```
-
-### url
-When a project with Pebble Autoconfig enabled is built, a HTML file with the name _index.html_ will be generated. The file contains UI and code to display and send configuration to the Pebble Watch.
-
-This file must be uploaded to a public host of your choice. Set the url property to the full address of this file.
-
-```
-"url": "http://wiki.pebble-autoconfig.googlecode.com/git/example/autoconfig.html",
-```
 
 ### description
 An optional field that will be displayed between header and form. HTML formatting is allowed.

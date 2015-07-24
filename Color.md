@@ -1,3 +1,4 @@
+Permits to choose a color from the Pebble's palette
 
 ## Overview
 | **Property** | **Required** | **Type** | **Description** |

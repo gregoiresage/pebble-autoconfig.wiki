@@ -1,10 +1,3 @@
-## [Pure](http://purecss.io/)
-Copyright © 2014 Yahoo! Inc
-
-CSS for styling most parts of buttons and form.
-
-License: [BSD License](https://github.com/yui/pure-site/blob/master/LICENSE.md)
-
 ## [PConfig](https://github.com/mcongrove/PebbleConfig)
 Copyright © 2013 Matthew Congrove
 

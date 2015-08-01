@@ -20,22 +20,6 @@ The following tasks are done automatically:
   1. Stores the values in the local storage of the watch
   1. Provides accessors to get the value of your settings in your code
 
-
-  * [Introduction](Introduction)
-  * [What's new?](WhatsNew)
-  * [Installation](Installation)
-  * [Configuration](Configuration)
-    * [App Info](AppInfo)
-      * [Boolean](Boolean)
-      * [Enum](Enum)
-      * [Integer](Integer)
-      * [String](String)
-      * [Color](Color)
-    * [Main](Main)
-  * [Projects using Pebble Autoconf](Projects)
-  * [Acknowledgements](Acknowledgements)
-  * [The team](Team)
-
 ## Get started
 Have a look at [Installation](Installation) and [Configuration](Configuration) to start using Pebble Autoconfig.
 

@@ -19,6 +19,8 @@ The following tasks are done automatically:
   1. Send the values to the Pebble Watch
   1. Stores the values in the local storage of the watch
   1. Provides accessors to get the value of your settings in your code
+
+
   * [Introduction](Introduction)
   * [What's new?](WhatsNew)
   * [Installation](Installation)

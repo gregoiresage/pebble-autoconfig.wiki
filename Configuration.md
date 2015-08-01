@@ -60,7 +60,7 @@ For full explaination of available fields and configuration, see the [App Info](
 ```
 
 ## Main
-For full explaination of available fields and configuration, see the [Main](Main.md) page.
+For full explaination of available fields and configuration, see the [Main](Main) page.
 
 ### Example
 ```

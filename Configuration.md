@@ -17,9 +17,6 @@ For full explaination of available fields and configuration, see the [App Info](
 	"ipaddress": 3
 },
 "preferences": {
-	"embeded": false,
-	"debug": true,
-	"url" : "http://wiki.pebble-autoconfig.googlecode.com/git/example/autoconfig.html",
 	"description": "Use the form to configure your <strong>Pebble Watch</strong>",
 	"items": [{
 		"name": "background",

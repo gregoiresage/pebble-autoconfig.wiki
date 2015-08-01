@@ -28,6 +28,7 @@ The following tasks are done automatically:
       * [Enum](Enum)
       * [Integer](Integer)
       * [String](String)
+      * [Color](Color)
     * [Main](Main)
   * [Projects using Pebble Autoconf](Projects)
   * [Acknowledgements](Acknowledgements)

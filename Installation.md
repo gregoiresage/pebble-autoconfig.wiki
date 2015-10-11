@@ -26,7 +26,7 @@ pip install -r requirements.txt
   1. Open your project directory from a console window
   1. Add Pebble Autoconfig to your project as a submodule:
 ```
-git submodule add http://code.google.com/p/pebble-autoconfig
+git submodule add https://github.com/gregoiresage/pebble-autoconfig.git
 ```
   1. Link of copy wscript from pebble-autoconfig directory to your projects directory:
 ```

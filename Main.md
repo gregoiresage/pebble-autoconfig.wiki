@@ -26,8 +26,10 @@ In your apps _init()_ function you must initialize Pebble Autoconfig. This will 
 
 ### Example
 ```
-static void init(void) {	
-	autoconfig_init();
+static void init(void) {
+	uint32_t size_inbound = 300; // to be tweaked with your settings
+	uint32_t size_outbound = 0;
+	autoconfig_init(size_inbound, size_outbound);
 
 	window = window_create();
 	window_stack_push(window, true);

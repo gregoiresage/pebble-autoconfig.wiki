@@ -64,7 +64,7 @@ static void in_received_handler(DictionaryIterator *iter, void *context) {
 }
 
 static void init(void) {	
-	autoconfig_init();
+	autoconfig_init(200,0);
 
 	app_message_register_inbox_received(in_received_handler);
 

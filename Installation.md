@@ -7,10 +7,7 @@ Installation can be done in two ways. Manually and using Git. The advantage of u
 1. Extract Pebble Autoconfig to a temporary folder
 1. Patch your current pebble sdk **YOU MUST TO DO THAT EVERYTIME YOU CHANGE THE SDK !!!**: 
 ```
-cd ~/.pebble-sdk/SDKs/current
-source .env/bin/activate
-pip install -r path/to/pebble-autoconfig/requirements.txt
-deactivate
+pip install --target=/full/path/to/your/home/.pebble-sdk/SDKs/current/.env/lib/python2.7/site-packages/ -r path/to/pebble-autoconfig/requirements.txt
 ```
 2. Remove the wsript 
 1. Remove the wsript and pebble-js-app.js file from your project
@@ -37,10 +34,7 @@ cp pebble-autoconfig/wscript-submodule wscript
 ```
   1. Patch your current pebble sdk **YOU MUST TO DO THAT EVERYTIME YOU CHANGE THE SDK !!!**: 
 ```
-cd ~/.pebble-sdk/SDKs/current
-source .env/bin/activate
-pip install -r pebble-autoconfig/requirements.txt
-deactivate
+pip install --target=/full/path/to/your/home/.pebble-sdk/SDKs/current/.env/lib/python2.7/site-packages/ -r path/to/pebble-autoconfig/requirements.txt
 ```
   1. Modify your [appinfo.json](Configuration#App_Info)
   1. Modify your [main.c](Configuration#Main)

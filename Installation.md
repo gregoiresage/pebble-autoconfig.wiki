@@ -2,26 +2,27 @@
 Installation can be done in two ways. Manually and using Git. The advantage of using Git is that Pebble Autoconfigs code can easily be updated whenever an update is released.
 
 ## Manually
-  1. Install [jinja2](http://jinja.pocoo.org/docs/intro/), [jsmin](https://pypi.python.org/pypi/jsmin/) and [cssmin](https://pypi.python.org/pypi/cssmin/0.2.0) for code generation
+
+1. Download the latest release of [Pebble Autoconfig](https://pebble-autoconfig.googlecode.com/archive/master.zip)
+1. Extract Pebble Autoconfig to a temporary folder
+1. Patch your current pebble sdk **YOU MUST TO DO THAT EVERYTIME YOU CHANGE THE SDK !!!**: 
 ```
-pip install -r requirements.txt 
+cd ~/.pebble-sdk/SDKs/current
+source .env/bin/activate
+pip install -r path/to/pebble-autoconfig/requirements.txt
+deactivate
 ```
-  1. Download the latest release of [Pebble Autoconfig](https://pebble-autoconfig.googlecode.com/archive/master.zip)
-  1. Extract Pebble Autoconfig to a temporary folder
-  1. Remove the wsript and pebble-js-app.js file from your project
-  1. Copy the wtools folder and wscript file from the temporary directory to your project directory
-  1. Modify your [appinfo.json](Configuration#App_Info)
-  1. Modify your [main.c](Configuration#Main)
-  1. Build your project
-  1. If not using embedded mode, host autoconfig.html online
-  1. From Pebble on your phone, select your app and click Settings
-  1. Enjoy Pebble Autoconfig
+2. Remove the wsript 
+1. Remove the wsript and pebble-js-app.js file from your project
+1. Copy the wtools folder and wscript file from the temporary directory to your project directory
+1. Modify your [appinfo.json](Configuration#App_Info)
+1. Modify your [main.c](Configuration#Main)
+1. Build your project
+1. If not using embedded mode, host autoconfig.html online
+1. From Pebble on your phone, select your app and click Settings
+1. Enjoy Pebble Autoconfig
 
 ## Using Git
-  1. Install [jinja2](http://jinja.pocoo.org/docs/intro/), [jsmin](https://pypi.python.org/pypi/jsmin/) and [cssmin](https://pypi.python.org/pypi/cssmin/0.2.0) for code generation
-```
-pip install -r requirements.txt 
-```
   1. Remove the wsript and pebble-js-app.js file from your project
   1. Open your project directory from a console window
   1. Add Pebble Autoconfig to your project as a submodule:
@@ -33,6 +34,13 @@ git submodule add https://github.com/gregoiresage/pebble-autoconfig.git
 ln -s pebble-autoconfig/wscript-submodule wscript
   or
 cp pebble-autoconfig/wscript-submodule wscript
+```
+  1. Patch your current pebble sdk **YOU MUST TO DO THAT EVERYTIME YOU CHANGE THE SDK !!!**: 
+```
+cd ~/.pebble-sdk/SDKs/current
+source .env/bin/activate
+pip install -r pebble-autoconfig/requirements.txt
+deactivate
 ```
   1. Modify your [appinfo.json](Configuration#App_Info)
   1. Modify your [main.c](Configuration#Main)

@@ -7,7 +7,7 @@ Permits to choose a color from the Pebble's palette
 | **title**    | yes          | string   | Title displayed in configuration page |
 | **description** | no           | string   | Description displayed in configuration page |
 | **type**     | yes          | string   | Set to color  |
-| **default**  | yes          | string  | Default color in hexadecimal format  |
+| **default**  | yes          | string  | name of the pebble color  |
 
 ## Example
 ```
@@ -16,7 +16,7 @@ Permits to choose a color from the Pebble's palette
 	"title": "Color",
 	"description": "The background color",
 	"type": "color",
-	"default": "0x00FF00"
+	"default": "GColorScreaminGreen"
 },
 ```
 

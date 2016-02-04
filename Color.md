@@ -7,7 +7,7 @@ Permits to choose a color from the Pebble's palette
 | **title**    | yes          | string   | Title displayed in configuration page |
 | **description** | no           | string   | Description displayed in configuration page |
 | **type**     | yes          | string   | Set to color  |
-| **default**  | yes          | integer  | Default color in hexadecimal format  |
+| **default**  | yes          | string  | Default color in hexadecimal format  |
 
 ## Example
 ```

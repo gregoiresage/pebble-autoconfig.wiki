@@ -7,7 +7,7 @@ Permits to choose a color from the Pebble's palette
 | **title**    | yes          | string   | Title displayed in configuration page |
 | **description** | no           | string   | Description displayed in configuration page |
 | **type**     | yes          | string   | Set to color  |
-| **default**  | yes          | string  | name of the pebble color  |
+| **default**  | yes          | string  | Name of the pebble GColor  |
 
 ## Example
 ```

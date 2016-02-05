@@ -1,3 +1,33 @@
+## 4.0
+**2016-02-05**
+
+### API break
+  * Use Pebble color names for color types instead of hexadecimal values
+
+### Added
+  * Add instructions when python modules are missing
+  * Automatically compute the inbox size (see documentation)
+
+
+## 3.2
+**2016-02-03**
+
+### Bugfixes
+  * Enable color for SDK3 for aplite 
+
+## 3.1
+**2015-12-04**
+
+### Bugfixes
+  * Slider text update
+
+### Added
+  * Configure inboux/outbox size
+
+## 3.0
+**2015-12-03**
+### Slate integration
+
 ## 2.0
 **2015-06-25**
 ### Update for Pebble SDK 3.0

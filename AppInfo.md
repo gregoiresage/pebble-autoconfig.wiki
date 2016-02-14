@@ -68,6 +68,13 @@ An optional field that will be displayed between header and form. HTML formattin
 "description": "Use the form to configure your <strong>Pebble Watch</strong>",
 ```
 
+### liveconfiguration
+An optional field that will enable/dsiable the liveconfiguration (true by default).
+
+```
+"liveconfiguration": true,
+```
+
 ### items
 An app can have one ore more preferences of different types. Preferences are JSON dictionaries in an array. If no item array is present the configuration page will be generated as a information page with no form.
 

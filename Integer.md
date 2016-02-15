@@ -9,7 +9,7 @@ Integer is a whole number value. We support values according to [int32\_t](http:
 | **type**     | yes          | string   | Set to integer  |
 | **min**      | yes          | integer  | Minimum value for the integer |
 | **max**      | yes          | integer  | Maximum value for the integer |
-| **step**    | no          | integer  | Step of the slider (1 by default) |
+| **step**    | no          | integer  | Step scale factor of the slider (1 by default) |
 | **default**  | yes          | integer  | Default value   |
 
 ## Example
@@ -21,6 +21,7 @@ Integer is a whole number value. We support values according to [int32\_t](http:
 	"type": "integer",
 	"min": 0,
 	"max": 100,
+        "step": 5,
 	"default": 17
 },
 ```
@@ -42,6 +43,12 @@ The maximum value allowed to be set. Must be larger than _min_.
 "max": 100,
 ```
 
+### step
+This is the Step scale factor of the slider for the integer. Default : 1.
+
+```
+"step": 5,
+```
 ### default
 Default value for the proporty. Must be between _min_ and _max_.
 

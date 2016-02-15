@@ -9,6 +9,7 @@ Integer is a whole number value. We support values according to [int32\_t](http:
 | **type**     | yes          | string   | Set to integer  |
 | **min**      | yes          | integer  | Minimum value for the integer |
 | **max**      | yes          | integer  | Maximum value for the integer |
+| **range**    | no          | integer  | Step of the slider (1 by default) |
 | **default**  | yes          | integer  | Default value   |
 
 ## Example
